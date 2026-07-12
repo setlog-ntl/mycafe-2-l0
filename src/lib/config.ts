@@ -281,7 +281,7 @@ export const siteConfig = {
   description: process.env.NEXT_PUBLIC_DESCRIPTION || '매일 아침, 직접 로스팅한 한 잔의 커피',
   descriptionEn: process.env.NEXT_PUBLIC_DESCRIPTION_EN || 'A cup of freshly roasted coffee every morning',
   phone: process.env.NEXT_PUBLIC_PHONE || '02-338-1204',
-  primaryColor: process.env.NEXT_PUBLIC_PRIMARY_COLOR || '#18181b',
+  primaryColor: process.env.NEXT_PUBLIC_PRIMARY_COLOR || '#8b6914',
   address: process.env.NEXT_PUBLIC_ADDRESS || '서울 마포구 연남로 23길 8',
   addressEn: process.env.NEXT_PUBLIC_ADDRESS_EN || '8, Yeonnam-ro 23-gil, Mapo-gu, Seoul',
   kakaoMapId: process.env.NEXT_PUBLIC_KAKAO_MAP_ID || '',
@@ -297,7 +297,7 @@ export const siteConfig = {
   naverBlogUrl: process.env.NEXT_PUBLIC_NAVER_BLOG_URL || '',
   kakaoChannelUrl: process.env.NEXT_PUBLIC_KAKAO_CHANNEL_URL || '',
   fontFamily: 'Nanum Myeongjo',
-  designPreset: 'warm-serif',
+  designPreset: 'midnight',
   gaId: process.env.NEXT_PUBLIC_GA_ID || null,
 };
 

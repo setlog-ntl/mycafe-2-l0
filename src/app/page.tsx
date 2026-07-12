@@ -14,7 +14,7 @@ function PresetSync() {
   return (
     <script
       dangerouslySetInnerHTML={{
-        __html: "document.documentElement.setAttribute('data-preset','" + (siteConfig.designPreset || 'warm-serif') + "')"
+        __html: "document.documentElement.setAttribute('data-preset','" + (siteConfig.designPreset || 'midnight') + "')"
       }}
     />
   );

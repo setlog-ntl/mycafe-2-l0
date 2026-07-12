@@ -1,9 +1,13 @@
 /* ── Preset Override (auto-generated) ── */
 :root {
-  --color-primary: #18181b;
-  --brand-primary: #18181b;
-  --brand-glow: rgba(24, 24, 27, 0.15);
-  --bg: #faf7f2;
-  --bg-alt: #f5f0e8;
-  --surface-border: #e8e0d0;
+  --color-primary: #8b6914;
+  --brand-primary: #8b6914;
+  --brand-glow: rgba(139, 105, 20, 0.15);
+  --bg: #0f0f0f;
+  --bg-alt: #171717;
+  --text-primary: #f0f0f0;
+  --text-secondary: #a0a0a0;
+  --surface-border: #2a2a2a;
+  color-scheme: dark;
+  --shadow-card: 0 1px 3px rgba(0,0,0,0.3), 0 4px 12px rgba(0,0,0,0.2);
 }
