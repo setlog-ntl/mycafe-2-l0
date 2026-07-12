@@ -1,0 +1,9 @@
+/* ── Preset Override (auto-generated) ── */
+:root {
+  --color-primary: #18181b;
+  --brand-primary: #18181b;
+  --brand-glow: rgba(24, 24, 27, 0.15);
+  --bg: #faf7f2;
+  --bg-alt: #f5f0e8;
+  --surface-border: #e8e0d0;
+}
